@@ -1,3 +1,7 @@
+# DevSecOps Engineering & Cloud Security
+
+Apuntes y cosas sobre DevSecOps.
+
 # Bóveda de estudio
 
 1. Abrí esta carpeta como vault en Obsidian.
