@@ -1,0 +1,9 @@
+{
+  "search": "-path:docs -file:CLAUDE -file:README",
+  "showArrow": true,
+  "colorGroups": [
+    {"query": "path:apuntes/conceptos", "color": {"a": 1, "rgb": 5025616}},
+    {"query": "path:apuntes/indices", "color": {"a": 1, "rgb": 16750592}},
+    {"query": "path:apuntes", "color": {"a": 1, "rgb": 2201331}}
+  ]
+}
