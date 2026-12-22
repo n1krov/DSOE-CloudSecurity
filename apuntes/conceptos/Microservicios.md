@@ -1,7 +1,7 @@
 ---
 tipo: concepto
 aliases: [Arquitectura de microservicios, Arquitectura con microservicios]
-materia: [Fundamentos de DevSecOps, Kubernetes y Docker, Seguridad en APIs]
+materia: [Fundamentos de DevSecOps, Kubernetes y Docker, Seguridad en APIs, Cloud Security Fundamentals]
 estado: por-repasar
 ---
 # Microservicios
@@ -17,6 +17,7 @@ A diferencia de una [[Arquitectura monolítica]], los microservicios permiten de
 - Se comunica mediante [[API]]: expone contratos HTTP/JSON entre servicios y consumidores.
 - Se empaqueta habitualmente con [[Docker]] y se orquesta con [[Kubernetes]]: facilita aislamiento, portabilidad y escalado independiente.
 - Se relaciona con [[Seguridad por diseño]]: permite aplicar defensa en profundidad y segmentación (por ejemplo con [[OAuth 2.0]]).
+- Desafía [[Cloud Security]] y comparte base con [[Entornos efímeros]]: ED5 (pp. 8 y 11) destaca que los microservicios aportan flexibilidad, pero aumentan la complejidad de la seguridad y permiten correr tareas *batch* efímeras en el mismo clúster.
 
 ## Fuentes
 - [[2.- De arquitectura monolítica a microservicios.pdf#page=3]]
@@ -27,6 +28,8 @@ A diferencia de una [[Arquitectura monolítica]], los microservicios permiten de
 - [[HackademyFundamentosdeDevSecOpsClase1Introduccinpptx-220420-131820.pdf#page=6]]
 - [[HackademyFundamentosdeDevSecOpsClase5CuntaSeguridadesSuficiente_pptx-220420-131951.pdf#page=12]]
 - [[HackademyFundamentosdeDevSecOpsClase6GobiernoRiesgoyAuditoriapptx-220420-131601.pdf#page=22]]
+- [[ED5-Hackademy - Cloud Security Fundamentals.pptx.pdf#page=8]]
+- [[ED5-Hackademy - Cloud Security Fundamentals.pptx.pdf#page=11]]
 
 > [!question]- ¿Qué ventajas operativas ofrecen los microservicios frente a un monolito?
 > Permiten desplegar cambios acotados a un servicio, usar distintos lenguajes según necesidad, aislar fallas para evitar caídas totales y escalar de forma independiente solo los módulos que requieren más recursos.

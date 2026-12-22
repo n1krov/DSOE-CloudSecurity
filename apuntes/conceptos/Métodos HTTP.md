@@ -1,7 +1,7 @@
 ---
 tipo: concepto
 aliases: [Verbos HTTP]
-materia: [Seguridad en APIs]
+materia: [Seguridad en APIs, Cloud Security Fundamentals]
 estado: por-repasar
 ---
 # Métodos HTTP
@@ -19,10 +19,12 @@ La Clase 3 de *Seguridad en APIs* (pp. 4–5) mapea los cinco verbos principales
 ## Relaciones
 - Operan sobre [[API|APIs]]: definen las acciones permitidas sobre cada *endpoint*.
 - Se complementan con [[Códigos de estado HTTP]]: cada petición recibe un código que indica el resultado de la operación.
+- Vector de riesgo en [[Pentesting Cloud]]: ED5 (p. 46) advierte que permitir mal uso de `PUT`, `POST` o `DELETE` en APIs cloud puede habilitar carga de *malware* o borrado de datos.
 
 ## Fuentes
 - [[3.- Trabajando con APIs.pdf#page=4]]
 - [[3.- Trabajando con APIs.pdf#page=5]]
+- [[ED5-Hackademy - Cloud Security Fundamentals.pptx.pdf#page=46]]
 
 > [!question]- ¿Qué diferencia hay entre los métodos `PUT` y `PATCH`?
 > `PUT` reemplaza o actualiza el recurso completo, mientras que `PATCH` realiza una modificación parcial (aunque la diapositiva 5 del PDF lo etiqueta por error como `DELETE`).

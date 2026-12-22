@@ -1,7 +1,7 @@
 ---
 tipo: concepto
 aliases: [SecDevOps, Agile sSDLC, Agile Security, Rugged DevOps, DevOps Security]
-materia: [Fundamentos de DevSecOps, Kubernetes y Docker, Seguridad en APIs]
+materia: [Fundamentos de DevSecOps, Kubernetes y Docker, Seguridad en APIs, Cloud Security Fundamentals]
 estado: por-repasar
 ---
 # DevSecOps
@@ -18,6 +18,7 @@ El enfoque tradicional suele ubicar la seguridad al final del proceso, actuando 
 - Aplica [[Shift Left]]: adelanta pruebas y políticas hacia el diseño, el desarrollo y la verificación de código.
 - Se operacionaliza con [[GRC]], [[Policy as Code]], [[Compliance as Code]] y [[Seguridad como código]]: convierte requisitos normativos y de seguridad en controles automatizados y auditables.
 - Protege entornos basados en [[Microservicios]], [[API]], [[Docker]] y [[Kubernetes]]: aporta prácticas de seguridad a arquitecturas distribuidas en la nube.
+- Se enfrenta a la velocidad de despliegue en [[Cloud Security]]: en ED5 (p. 8) se advierte que DevOps suele ir por delante de la seguridad y cada nuevo servicio amplía la superficie de ataque.
 
 ## Fuentes
 - [[HackademyFundamentosdeDevSecOpsClase2PorqueDevSecOps_pptx-220420-131839.pdf#page=4]]
@@ -26,6 +27,7 @@ El enfoque tradicional suele ubicar la seguridad al final del proceso, actuando 
 - [[HackademyFundamentosdeDevSecOpsClase2PorqueDevSecOps_pptx-220420-131839.pdf#page=11]]
 - [[HackademyFundamentosdeDevSecOpsClase33manerasdepensarDevOpsmsSecuritypptx-220420-131858.pdf#page=5]]
 - [[1.- Introducción a la seguridad en APIs.pdf#page=1]]
+- [[ED5-Hackademy - Cloud Security Fundamentals.pptx.pdf#page=8]]
 
 > [!question]- ¿Por qué el material afirma que DevSecOps no es un puesto de trabajo ni un producto?
 > Porque es una filosofía y cultura de colaboración que fusiona desarrollo, seguridad y operaciones; aunque existan ofertas laborales y herramientas asociadas, comprar software o contratar un rol aislado no reemplaza integrar la seguridad en todo el ciclo de vida.

@@ -1,7 +1,7 @@
 ---
 tipo: concepto
 aliases: [Docker Platform]
-materia: [Fundamentos de DevSecOps, Kubernetes y Docker, Seguridad en APIs]
+materia: [Fundamentos de DevSecOps, Kubernetes y Docker, Seguridad en APIs, Cloud Security Fundamentals]
 estado: por-repasar
 ---
 # Docker
@@ -17,6 +17,7 @@ Docker resuelve problemas clásicos de portabilidad («en mi máquina funciona»
 - Se compone de [[Docker Client]], [[Docker Engine]] y [[Docker Registry]]: separan la línea de comandos, el motor de ejecución y la distribución de imágenes.
 - Se compara con [[Máquina Virtual]]: evita incluir un sistema operativo invitado completo por aplicación.
 - Se integra con [[Microservicios]] y [[Kubernetes]]: aporta el empaquetado que luego orquesta un clúster.
+- Habilita [[Entornos efímeros]]: en ED5 (p. 12) se lo destaca junto a [[Kubernetes]] como estándar para crear entornos de desarrollo efímeros similares a producción.
 
 ## Fuentes
 - [[ED2-Hackademy Kubernetes y Docker Fundamentals.pptx-1.pdf#page=8]]
@@ -25,6 +26,7 @@ Docker resuelve problemas clásicos de portabilidad («en mi máquina funciona»
 - [[2.- De arquitectura monolítica a microservicios.pdf#page=13]]
 - [[2.- De arquitectura monolítica a microservicios.pdf#page=14]]
 - [[HackademyFundamentosdeDevSecOpsClase2PorqueDevSecOps_pptx-220420-131839.pdf#page=6]]
+- [[ED5-Hackademy - Cloud Security Fundamentals.pptx.pdf#page=12]]
 
 > [!question]- ¿Qué tres componentes principales integran la arquitectura de Docker?
 > El cliente Docker (`Docker Client` / CLI), el host con el demonio y recursos locales (`Docker Engine`, imágenes y contenedores) y el registro remoto de imágenes (`Docker Registry`, como Docker Hub).

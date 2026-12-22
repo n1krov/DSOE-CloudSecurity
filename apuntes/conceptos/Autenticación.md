@@ -1,7 +1,7 @@
 ---
 tipo: concepto
 aliases: [AuthN]
-materia: [Seguridad en APIs]
+materia: [Seguridad en APIs, Cloud Security Fundamentals]
 estado: por-repasar
 ---
 # Autenticación
@@ -17,6 +17,7 @@ La Clase 5 de *Seguridad en APIs* señala que combinar dos factores conforma MFA
 - Se simplifica con [[Single Sign-On (SSO)]], [[SAML]], [[OpenID Connect]] y [[Social Login]]: protocolos y experiencias centralizadas de inicio de sesión.
 - Usa [[JWT]] y cookies: mecanismos para transportar el estado autenticado.
 - Cuando falla en una API devuelve `401 Unauthorized` ([[Códigos de estado HTTP]]).
+- Componente clave de [[IAM (Gestión de Identidad y Acceso)]]: ED5 (pp. 18–19) repasa los tres factores de autenticación e ilustra el acceso multifactor (MFA) hacia nube, red y proveedores externos.
 
 ## Fuentes
 - [[4.- Json Web Tokens.pdf#page=4]]
@@ -25,6 +26,8 @@ La Clase 5 de *Seguridad en APIs* señala que combinar dos factores conforma MFA
 - [[5.- Autenticación en APIs.pdf#page=5]]
 - [[5.- Autenticación en APIs.pdf#page=6]]
 - [[5.- Autenticación en APIs.pdf#page=7]]
+- [[ED5-Hackademy - Cloud Security Fundamentals.pptx.pdf#page=18]]
+- [[ED5-Hackademy - Cloud Security Fundamentals.pptx.pdf#page=19]]
 
 > [!question]- ¿Qué tres categorías de factores de autenticación enumera la Clase 5?
 > Algo que se conoce (por ejemplo, una contraseña), algo que se es (biometría) y algo que se tiene (un token físico o digital).

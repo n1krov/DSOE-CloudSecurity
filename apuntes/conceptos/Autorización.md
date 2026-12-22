@@ -1,7 +1,7 @@
 ---
 tipo: concepto
 aliases: [AuthZ, Control de acceso]
-materia: [Seguridad en APIs]
+materia: [Seguridad en APIs, Cloud Security Fundamentals]
 estado: por-repasar
 ---
 # Autorización
@@ -17,11 +17,13 @@ La Clase 6 de *Seguridad en APIs* menciona tres modelos clásicos de control de 
 - Implementada habitualmente con [[Control de acceso basado en roles (RBAC)]]: asigna permisos a partir de roles.
 - Representada mediante [[Audiencias y Scopes en JWT]]: claims `aud`, `scope`, `role` y `permission` validados en el backend.
 - Cuando se deniega en una API devuelve `403 Forbidden` ([[Códigos de estado HTTP]]).
+- Integrada en [[IAM (Gestión de Identidad y Acceso)]]: define qué acciones tiene permitidas cada identidad en entornos cloud (ED5, p. 17).
 
 ## Fuentes
 - [[6.- Autorización.pdf#page=3]]
 - [[6.- Autorización.pdf#page=4]]
 - [[6.- Autorización.pdf#page=12]]
+- [[ED5-Hackademy - Cloud Security Fundamentals.pptx.pdf#page=17]]
 
 > [!question]- ¿Dónde debe validarse siempre la autorización y bajo qué principio?
 > Siempre del lado del servidor (backend), siguiendo el principio del menor privilegio (otorgar solo los permisos mínimos necesarios).

@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Se procesaron los 13 PDFs únicos disponibles en `material/` (307 páginas únicas en total, más 1 duplicado exacto detectado). Se generaron 15 apuntes, 78 notas de conceptos, 3 índices por materia y 81 imágenes extraídas y verificadas visualmente en `material/img/`.
+Se procesaron los 14 PDFs únicos disponibles en `material/` (359 páginas únicas en total, más 1 duplicado exacto detectado). Se generaron 16 apuntes, 89 notas de conceptos, 4 índices por materia y 92 imágenes extraídas y verificadas visualmente en `material/img/`.
 
 ## Material procesado
 | Archivo | Fecha | Apunte | Imágenes | Notas |
@@ -19,6 +19,7 @@ Se procesaron los 13 PDFs únicos disponibles en `material/` (307 páginas únic
 | `material/ED4/4.- Json Web Tokens.pdf` | 2026-12-22 | [[ED4 - Clase 4 - JSON Web Tokens (JWT)]] | 3 (`material/img/ED4/`) | 9 págs. Diapositivas de HMAC (p. 7) y RSASSA (p. 8) vacías (solo título); cadena JWT truncada y uso de `Base64` en vez de `Base64URL` en pp. 5–6. |
 | `material/ED4/5.- Autenticación en APIs.pdf` | 2026-12-22 | [[ED4 - Clase 5 - Autenticación en APIs]] | 11 (`material/img/ED4/`) | 20 págs. B2C/B2B, IdP, SSO, SAML, OpenID Connect y Social Login (botón obsoleto Google+). Etiquetas confusas en diagrama ROPC (p. 16). |
 | `material/ED4/6.- Autorización.pdf` | 2026-12-22 | [[ED4 - Clase 6 - Autorización]] | 4 (`material/img/ED4/`) | 12 págs. pp. 9–11 idénticas a Clase 5 pp. 5–7 (se reutilizan sus PNGs). Falta comilla de cierre en `"aud"` en capturas de pp. 7, 8 y 12. |
+| `material/ED5-Hackademy - Cloud Security Fundamentals.pptx.pdf` | 2026-12-22 | [[ED5 - Cloud Security Fundamentals]] | 11 (`material/img/ED5/`) | 52 págs. Docente: Eric Balderrama. Incluye matriz IaaS/PaaS/SaaS sin texto en p. 10, pilares de Cloud Security, IAM/MFA, regiones y AZs, IR, pentesting cloud y roadmap. |
 
 ## Pendientes y dudas
 - **Duplicado ED2 / ED3:** `material/ED3Hackademy Kubernetes y Docker Fundamentals.pptx.pdf` tiene exactamente el mismo SHA-256 (`765f8e665a71d8e41a06e09a4eced37f91d4792f9dcbe278803abdb0ea6f4892`) que `material/ED2-Hackademy Kubernetes y Docker Fundamentals.pptx-1.pdf`. ¿El módulo **ED3** correspondía a otro archivo distinto que faltó subir, o simplemente se copió dos veces? No se borró ni modificó ningún archivo original.
@@ -37,4 +38,5 @@ Se procesaron los 13 PDFs únicos disponibles en `material/` (307 páginas únic
   - ED2 p. 110 menciona «AWS AKS» en lugar de **Azure AKS** (en AWS es **EKS**); p. 97 marca AWS Fargate como «no disponible» (material ~2018).
   - ED4 Clase 3 p. 5 etiqueta `PATCH → DELETE` (corresponde a `UPDATE` parcial) y p. 9 dice `400 OK` (corresponde a `400 Bad Request`).
   - ED4 Clase 6 p. 6 atribuye «larga duración» a tokens OAuth frente a «corta duración» a OpenID (aclarado en callout).
+  - ED5 (`ED5-Hackademy - Cloud Security Fundamentals.pptx.pdf`): erratas menores (`RECAPT` en p. 6, `Compilance` en imagen p. 14, `ACCESSO` en p. 19, `Accesibilidad` en vez de *Disponibilidad* en tríada CIA p. 24, `en la cara de contención` p. 42, correo `ericbaderrama@gmail.com` en p. 51), ícono que cubre parcialmente `tarjeta de ID.` en p. 18 y frase incompleta en p. 12. En metadatos del PDF figuran también 2 URLs a `docs.google.com/file/...` sin texto visible en las láminas revisadas.
 - **Herramienta opcional ausente:** `libreoffice`/`soffice` no está instalado, aunque no fue necesario porque todo el material actual está en PDF.
