@@ -1,0 +1,49 @@
+name: Deploy Quartz to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Preparar contenido
+        run: |
+          mkdir -p _content/img
+          cp -r apuntes/. _content/
+          cp -r material/img/. _content/img/
+          find _content -name '.gitkeep' -delete
+
+      - uses: quartz-community/action@v1
+        with:
+          directory: _content
+          base-url: n1krov.github.io/DSOE-CloudSecurity
+          configuration: |
+            configuration:
+              pageTitle: "DevSecOps & Cloud Security"
+              locale: "es-ES"
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
